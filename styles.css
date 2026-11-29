@@ -374,6 +374,9 @@ h2{font-family:var(--head);font-weight:700;font-size:clamp(30px,4vw,46px);line-h
   background:rgba(255,255,255,.92);color:#C8102E;box-shadow:0 10px 26px rgba(0,0,0,.28);
   transition:transform .25s ease,background .25s ease}
 .tplay:hover .tbtn{transform:translate(-50%,-50%) scale(1.08);background:#fff}
+.tcard figcaption .tyt{display:inline-block;margin-left:6px;font-weight:500;font-size:11.5px;
+  color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+.tcard figcaption .tyt:hover{color:var(--navy)}
 .tcard figcaption{margin-top:11px;font-family:var(--head);font-size:13px;font-weight:600;
   letter-spacing:.03em;color:var(--navy);text-align:center}
 .tcard.playing{border-radius:16px;overflow:hidden;background:#000}

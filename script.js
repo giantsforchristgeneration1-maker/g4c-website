@@ -273,6 +273,7 @@ document.querySelectorAll('.seemore').forEach(btn => {
   cells.forEach((cell) => {
     cell.addEventListener('click', (e) => {
       if (e.target.closest('iframe')) return;
+      if (e.target.closest('a')) return; // 'Open on YouTube' stays a normal link
       play(cell);
     });
   });
