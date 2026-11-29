@@ -252,30 +252,55 @@ document.querySelectorAll('.seemore').forEach(btn => {
 })();
 
 
-// ---------- testimonials: play YouTube Shorts inline ----------
+// ---------- testimonials: one full-screen player, one video at a time ----------
 (() => {
   const cells = [...document.querySelectorAll('.tcard[data-vid]')];
-  if (!cells.length) return;
+  const box = document.getElementById('vlb');
+  if (!cells.length || !box) return;
 
-  const play = (cell) => {
-    if (cell.classList.contains('playing')) return;
+  const stage = document.getElementById('vlbFrame');
+  const cap = document.getElementById('vlbCap');
+  const yt = document.getElementById('vlbYt');
+
+  const close = () => {
+    stage.replaceChildren();          // removing the iframe stops playback immediately
+    box.classList.remove('open');
+    box.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  };
+
+  const open = (cell) => {
     const id = cell.dataset.vid;
+    const label = (cell.querySelector('figcaption') || {}).textContent || 'Testimony';
+    cap.textContent = label.replace(/Open on YouTube/i, '').trim();
+    yt.href = `https://youtube.com/shorts/${id}`;
+
     const frame = document.createElement('iframe');
-    frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0&modestbranding=1`;
-    frame.title = (cell.querySelector('figcaption') || {}).textContent || 'Testimony';
+    frame.src = `https://www.youtube-nocookie.com/embed/${id}` +
+                '?autoplay=1&playsinline=1&rel=0&modestbranding=1&iv_load_policy=3';
+    frame.title = cap.textContent;
     frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
     frame.allowFullscreen = true;
-    frame.loading = 'eager';
-    cell.classList.add('playing');
-    cell.replaceChildren(frame);
+
+    stage.replaceChildren(frame);     // only ever one player in the document
+    box.classList.add('open');
+    box.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
   };
 
   cells.forEach((cell) => {
     cell.addEventListener('click', (e) => {
-      if (e.target.closest('iframe')) return;
-      if (e.target.closest('a')) return; // 'Open on YouTube' stays a normal link
-      play(cell);
+      if (e.target.closest('a')) return;   // 'Open on YouTube' stays a normal link
+      open(cell);
     });
+    cell.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(cell); }
+    });
+  });
+
+  box.querySelectorAll('[data-vlb-close]').forEach((el) => el.addEventListener('click', close));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && box.classList.contains('open')) close();
   });
 })();
 
