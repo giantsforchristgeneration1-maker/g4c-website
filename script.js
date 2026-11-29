@@ -254,6 +254,7 @@ document.querySelectorAll('.seemore').forEach(btn => {
 
 // ---------- testimonials: one full-screen player, one video at a time ----------
 (() => {
+  const boot = () => {
   const cells = [...document.querySelectorAll('.tcard[data-vid]')];
   const box = document.getElementById('vlb');
   if (!cells.length || !box) return;
@@ -302,6 +303,11 @@ document.querySelectorAll('.seemore').forEach(btn => {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && box.classList.contains('open')) close();
   });
+  };
+
+  // run now if the markup is already parsed, otherwise wait for it
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
 })();
 
 // warm the Paystack script after load so the first tap is instant
