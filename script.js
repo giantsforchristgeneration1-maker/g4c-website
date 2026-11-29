@@ -252,6 +252,32 @@ document.querySelectorAll('.seemore').forEach(btn => {
 })();
 
 
+// ---------- testimonials: play YouTube Shorts inline ----------
+(() => {
+  const cells = [...document.querySelectorAll('.tcard[data-vid]')];
+  if (!cells.length) return;
+
+  const play = (cell) => {
+    if (cell.classList.contains('playing')) return;
+    const id = cell.dataset.vid;
+    const frame = document.createElement('iframe');
+    frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0&modestbranding=1`;
+    frame.title = (cell.querySelector('figcaption') || {}).textContent || 'Testimony';
+    frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.allowFullscreen = true;
+    frame.loading = 'eager';
+    cell.classList.add('playing');
+    cell.replaceChildren(frame);
+  };
+
+  cells.forEach((cell) => {
+    cell.addEventListener('click', (e) => {
+      if (e.target.closest('iframe')) return;
+      play(cell);
+    });
+  });
+})();
+
 // warm the Paystack script after load so the first tap is instant
 window.addEventListener('load', () => {
   setTimeout(() => {

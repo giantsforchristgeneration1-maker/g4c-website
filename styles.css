@@ -356,6 +356,31 @@ h2{font-family:var(--head);font-weight:700;font-size:clamp(30px,4vw,46px);line-h
   .to-top{bottom:86px}
 }
 
+
+/* ---------- testimonials: vertical videos ---------- */
+.testi{padding:96px 0;background:#F6F8FB}
+.testi .lede{max-width:620px;margin:14px 0 40px;font-size:15.5px;line-height:1.7;color:var(--muted)}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:1000px){.tgrid{grid-template-columns:repeat(2,1fr);gap:16px}}
+@media(max-width:560px){.tgrid{grid-template-columns:repeat(2,1fr);gap:12px}}
+.tcard{margin:0}
+.tplay{position:relative;display:block;width:100%;aspect-ratio:9/16;padding:0;border:0;cursor:pointer;
+  border-radius:16px;overflow:hidden;background:#0A2A4A}
+.tplay img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease,filter .3s ease}
+.tplay:hover img{transform:scale(1.04)}
+.tplay::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,12,22,0) 45%,rgba(4,12,22,.55) 100%)}
+.tbtn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;
+  width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.92);color:#C8102E;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  transition:transform .25s ease,background .25s ease}
+.tplay:hover .tbtn{transform:translate(-50%,-50%) scale(1.08);background:#fff}
+.tcard figcaption{margin-top:11px;font-family:var(--head);font-size:13px;font-weight:600;
+  letter-spacing:.03em;color:var(--navy);text-align:center}
+.tcard.playing{border-radius:16px;overflow:hidden;background:#000}
+.tcard.playing figcaption{margin-top:11px}
+.tcard iframe{display:block;width:100%;aspect-ratio:9/16;border:0}
+.testi .gal-note{margin-top:34px;text-align:center}
+
 /* ---------- to top ---------- */
 .to-top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:17px;box-shadow:0 8px 24px rgba(10,42,74,.25);z-index:50}
 
