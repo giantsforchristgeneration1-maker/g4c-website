@@ -277,7 +277,7 @@ document.querySelectorAll('.seemore').forEach(btn => {
     yt.href = `https://youtube.com/shorts/${id}`;
 
     const frame = document.createElement('iframe');
-    frame.src = `https://www.youtube-nocookie.com/embed/${id}` +
+    frame.src = `https://www.youtube.com/embed/${id}` +
                 '?autoplay=1&playsinline=1&rel=0&modestbranding=1&iv_load_policy=3';
     frame.title = cap.textContent;
     frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
