@@ -407,6 +407,33 @@ h2{font-family:var(--head);font-weight:700;font-size:clamp(30px,4vw,46px);line-h
   .vlb-x{top:12px;right:12px;width:40px;height:40px}
 }
 
+
+/* ---------- contact ---------- */
+.contact{padding:96px 0;background:#fff}
+.c-lede{max-width:620px;margin:14px 0 34px;font-size:15.5px;line-height:1.7;color:var(--muted)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:34px}
+@media(max-width:640px){.c-grid{grid-template-columns:1fr}}
+.ccard{display:flex;align-items:center;gap:16px;padding:20px 22px;border:1px solid #E4EBF4;border-radius:16px;
+  background:#F8FAFD;text-decoration:none;transition:border-color .2s ease,background .2s ease,transform .2s ease}
+.ccard:hover{border-color:var(--green);background:#fff;transform:translateY(-2px)}
+.cico{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:rgba(46,158,98,.12);
+  color:var(--green);flex-shrink:0}
+.c-body strong{display:block;font-family:var(--head);font-size:19px;font-weight:700;color:var(--navy);letter-spacing:-.01em}
+.c-body small{display:block;margin-top:3px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.c-follow{font-family:var(--head);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:14px}
+.soc-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:34px}
+@media(max-width:900px){.soc-row{grid-template-columns:1fr}}
+.soc{display:flex;align-items:center;gap:12px;padding:15px 16px;border:1px solid #E4EBF4;border-radius:14px;
+  text-decoration:none;background:#fff;transition:border-color .2s ease,box-shadow .2s ease}
+.soc:hover{border-color:var(--navy);box-shadow:0 10px 26px rgba(10,42,74,.08)}
+.soc svg{color:var(--navy);flex-shrink:0}
+.soc span{min-width:0}
+.soc strong{display:block;font-family:var(--head);font-size:13.5px;font-weight:600;color:var(--navy);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.soc small{display:block;margin-top:2px;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.c-cta{margin-top:4px}
+
 /* ---------- to top ---------- */
 .to-top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:17px;box-shadow:0 8px 24px rgba(10,42,74,.25);z-index:50}
 
