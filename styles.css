@@ -45,12 +45,14 @@ img{display:block;max-width:100%}
 .logo-text{display:flex;flex-direction:column;line-height:1.15}
 .logo-text strong{font-family:var(--head);font-size:15px;font-weight:600;color:var(--navy);letter-spacing:-.01em}
 .logo-text em{font-style:normal;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.nav{display:flex;gap:30px;margin-left:auto}
-.nav a{font-size:14.5px;font-weight:500;color:var(--navy);padding:6px 0;position:relative;transition:color .2s}
+.nav{display:flex;gap:24px;margin-left:auto}
+.nav a{font-size:14px;font-weight:500;color:var(--navy);padding:6px 0;position:relative;transition:color .2s;white-space:nowrap}
 .nav a:hover{color:var(--red)}
 .nav a::after{content:'';position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--red);transition:width .25s}
 .nav a:hover::after{width:100%}
 .header-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+
+@media(max-width:1180px){.nav{gap:18px}.nav a{font-size:13.5px}}
 
 /* ---------- buttons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:44px;padding:0 22px;border-radius:999px;font-family:var(--sans);font-size:13.5px;font-weight:600;border:1.5px solid transparent;cursor:pointer;transition:background .22s,color .22s,border-color .22s,transform .18s;white-space:nowrap}
