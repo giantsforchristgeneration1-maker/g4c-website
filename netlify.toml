@@ -14,6 +14,38 @@
       Referrer-Policy = "strict-origin-when-cross-origin"
       Content-Security-Policy = "default-src 'self'; script-src 'self' https://js.paystack.co; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://checkout.paystack.com https://i.ytimg.com https://img.youtube.com; connect-src 'self' https://api.paystack.co https://checkout.paystack.com; frame-src https://checkout.paystack.com https://www.youtube-nocookie.com https://www.youtube.com; media-src 'self' https://*.googlevideo.com; form-action 'self'; base-uri 'self'; frame-ancestors 'self'"
 
+# static assets: cache hard so repeat visits and the CDN edge skip the network
+[[headers]]
+  for = "/img/*"
+    [headers.values]
+      cache-control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/brand/*"
+    [headers.values]
+      cache-control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/*.css"
+    [headers.values]
+      cache-control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*.js"
+    [headers.values]
+      cache-control = "public, max-age=604800"
+
+# pages: always revalidate so new posts appear immediately, but stay cacheable
+[[headers]]
+  for = "/*.html"
+    [headers.values]
+      cache-control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/blog/*"
+    [headers.values]
+      cache-control = "public, max-age=0, must-revalidate"
+
 # extensionless canonical URLs — redirect the .html versions
 [[redirects]]
   from = "/about.html"
