@@ -13,3 +13,70 @@
       X-Content-Type-Options = "nosniff"
       Referrer-Policy = "strict-origin-when-cross-origin"
       Content-Security-Policy = "default-src 'self'; script-src 'self' https://js.paystack.co; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://checkout.paystack.com https://i.ytimg.com https://img.youtube.com; connect-src 'self' https://api.paystack.co https://checkout.paystack.com; frame-src https://checkout.paystack.com https://www.youtube-nocookie.com https://www.youtube.com; media-src 'self' https://*.googlevideo.com; form-action 'self'; base-uri 'self'; frame-ancestors 'self'"
+
+# extensionless canonical URLs — redirect the .html versions
+[[redirects]]
+  from = "/about.html"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fellowship.html"
+  to = "/fellowship"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/outreach.html"
+  to = "/outreach"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/students.html"
+  to = "/students"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/media.html"
+  to = "/media"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/give.html"
+  to = "/give"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/press.html"
+  to = "/press"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/testimonials.html"
+  to = "/testimonials"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq.html"
+  to = "/faq"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/:slug.html"
+  to = "/blog/:slug"
+  status = 301
+  force = true
