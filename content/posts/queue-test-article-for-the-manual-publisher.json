@@ -1,0 +1,14 @@
+{
+ "slug": "queue-test-article-for-the-manual-publisher",
+ "title": "Queue test article for the manual publisher",
+ "desc": "This is a one-off test of the manual publishing pipeline. What it checks the queue is read the page builds Netlify deploys it It will be removed...",
+ "tag": "Test",
+ "excerpt": "This is a one-off test of the manual publishing pipeline. What it checks the queue is read the page builds Netlify deploys it It will be removed...",
+ "body": "<p>This is a one-off test of the manual publishing pipeline.</p>\n<h2>What it checks</h2>\n<ul><li>the queue is read</li><li>the page builds</li><li>Netlify deploys it</li></ul>\n<p>It will be removed straight after the check.</p>",
+ "publish_on": "2026-12-01",
+ "status": "published",
+ "date": "2026-12-01",
+ "source": "manual",
+ "cycle": 1,
+ "seq": 1
+}
