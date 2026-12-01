@@ -479,6 +479,9 @@ h2{font-family:var(--head);font-weight:700;font-size:clamp(30px,4vw,46px);line-h
 .article h1{font-family:var(--head);font-size:clamp(27px,3.6vw,42px);line-height:1.15;color:var(--navy);
   letter-spacing:-.02em;margin:8px 0 14px}
 .article-meta{font-size:12.5px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-bottom:30px}
+.topic-lede{font-size:17px;line-height:1.7;color:var(--muted);margin:6px 0 26px;max-width:72ch}
+.article .updated{font-size:12.5px;color:var(--muted);background:#F4F7FB;border-radius:10px;padding:10px 14px;
+  display:inline-block;margin-top:-6px}
 .article p{font-size:16px;line-height:1.78;color:#33445A;margin-bottom:18px}
 .article h2{font-family:var(--head);font-size:24px;color:var(--navy);margin:38px 0 10px;letter-spacing:-.01em}
 .article h3{font-family:var(--head);font-size:18px;color:var(--navy);margin:26px 0 8px}
