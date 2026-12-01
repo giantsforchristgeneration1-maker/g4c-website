@@ -28,12 +28,12 @@
 [[headers]]
   for = "/*.css"
     [headers.values]
-      cache-control = "public, max-age=604800"
+      cache-control = "public, max-age=3600"
 
 [[headers]]
   for = "/*.js"
     [headers.values]
-      cache-control = "public, max-age=604800"
+      cache-control = "public, max-age=3600"
 
 # pages: always revalidate so new posts appear immediately, but stay cacheable
 [[headers]]
