@@ -510,6 +510,10 @@ h2{font-family:var(--head);font-weight:700;font-size:clamp(30px,4vw,46px);line-h
 .bs-more a{color:var(--red);text-decoration:none}
 .bs-more a:hover{text-decoration:underline}
 
+.sec-venue{margin-top:10px;font-size:13.5px;line-height:1.6;color:var(--muted);max-width:46ch}
+.sec-venue strong{color:var(--navy)}
+.c-lede a{color:var(--red);text-decoration:underline;text-underline-offset:2px}
+
 /* ---------- to top ---------- */
 .to-top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:17px;box-shadow:0 8px 24px rgba(10,42,74,.25);z-index:50}
 
