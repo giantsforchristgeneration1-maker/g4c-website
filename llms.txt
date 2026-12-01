@@ -76,3 +76,7 @@ giantsforchristgeneration@gmail.com.
 ## Citing G4C
 
 - [/press.html](https://g4cgeneration.site/press.html) — canonical fact sheet, boilerplate and contact details for citation
+
+## Machine-readable record
+
+- [/facts.json](https://g4cgeneration.site/facts.json) — verified entity facts as JSON-LD (name, address, leadership, contact, figures)

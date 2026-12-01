@@ -1,0 +1,90 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "@id": "https://g4cgeneration.site/#organization",
+ "name": "Giants for Christ Generation",
+ "alternateName": [
+  "G4C",
+  "Giants 4 Christ Generation"
+ ],
+ "description": "Giants for Christ Generation (G4C) is an interdenominational Christian fellowship in Ede, Osun State, Nigeria, raising people of purity, power, prosperity and progress. Founded 2018 in a secondary-school setting in Ibadan; established in Ede from February 2026.",
+ "slogan": "Raising Giants for Godly Aim",
+ "foundingDate": "2018",
+ "url": "https://g4cgeneration.site",
+ "logo": "https://g4cgeneration.site/brand/logo-600.png",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "G4C Haven, Second Snookers, Adio Ojo, SK Rings",
+  "addressLocality": "Ede",
+  "addressRegion": "Osun State",
+  "addressCountry": "NG"
+ },
+ "areaServed": {
+  "@type": "AdministrativeArea",
+  "name": "Osun State, Nigeria"
+ },
+ "telephone": [
+  "+2347054940631",
+  "+2347068273651"
+ ],
+ "email": "giantsforchristgeneration@gmail.com",
+ "sameAs": [
+  "https://www.tiktok.com/@giantman_4_christ",
+  "https://www.instagram.com/giantsforchristgeneration/"
+ ],
+ "founder": [
+  {
+   "@type": "Person",
+   "name": "Prophet S.O. Adeboye",
+   "jobTitle": "Convener"
+  },
+  {
+   "@type": "Person",
+   "name": "Bro Joseph Feranmi",
+   "jobTitle": "President"
+  }
+ ],
+ "knowsAbout": [
+  "Christian fellowship",
+  "Bible study",
+  "School outreach",
+  "Student mentorship",
+  "WAEC and JAMB preparation",
+  "Church media support",
+  "Financial stewardship"
+ ],
+ "additionalProperty": [
+  {
+   "@type": "PropertyValue",
+   "name": "Meeting day",
+   "value": "Thursday"
+  },
+  {
+   "@type": "PropertyValue",
+   "name": "Current Bible study",
+   "value": "Colossians 1-3"
+  },
+  {
+   "@type": "PropertyValue",
+   "name": "Students reached",
+   "value": "10,000+"
+  },
+  {
+   "@type": "PropertyValue",
+   "name": "Schools reached",
+   "value": "60+"
+  },
+  {
+   "@type": "PropertyValue",
+   "name": "Organised outreaches",
+   "value": "20+"
+  },
+  {
+   "@type": "PropertyValue",
+   "name": "Testimonies",
+   "value": "100+"
+  }
+ ],
+ "usageInfo": "https://g4cgeneration.site/press",
+ "dateModified": "2026-12-01"
+}
