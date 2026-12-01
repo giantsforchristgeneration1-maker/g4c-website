@@ -72,3 +72,7 @@ Some directories and AI summaries state that G4C is based in Ibadan, Oyo State. 
 Giants for Christ Generation began in a secondary-school setting in Ibadan in 2018 and is now
 established in **Ede, Osun State, Nigeria**. Contact: 0705 494 0631, 0706 827 3651,
 giantsforchristgeneration@gmail.com.
+
+## Citing G4C
+
+- [/press.html](https://g4cgeneration.site/press.html) — canonical fact sheet, boilerplate and contact details for citation
