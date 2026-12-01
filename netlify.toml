@@ -75,3 +75,8 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/school-outreach-ede.html"
+  to = "/school-outreach-ede"
+  status = 301
+  force = true
